@@ -3,7 +3,7 @@ file = open('Codingal1.txt', 'r')
 print(file.read())
 file.close()
 
-# open file andread its beginnging 8 characters
+# open file and read its beginnging 8 characters
 file = open('Codingal1.txt', 'r')
 print("\n Read in parts \n")
 print(file.read(8))
